@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=3388ff&height=200&section=header&text=Home%20Assistant%20&fontSize=70&theme=dark&fontAlignY=40&animation=fadeIn" width="100%" />
+[![Discord](https://img.shields.io/discord/TON_ID_DISCORD?color=7289da&logo=discord&logoColor=white)](TON_LIEN_INVITATION_DISCORD)
 
 # 🌌 xez7082 | Digital Architect
 
