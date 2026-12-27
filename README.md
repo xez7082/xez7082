@@ -1,64 +1,73 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=3388ff&height=200&section=header&text=Home%20Assistant%20&fontSize=70&theme=dark&fontAlignY=40&animation=fadeIn" width="100%" />
+<img src="img/banniere.png" alt="Nexus : tableaux de bord et outils gratuits pour Home Assistant, en français" width="100%" />
 
 [![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
-
-# 🌌 xez7082 | Digital Architect
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Main_Focus-Home_Assistant-41BDF5?style=for-the-badge&logo=home-assistant&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scripting-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/OS-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-</p>
-
----
-
-### 🧊 Smart Ecosystem & Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,nodejs,html,css,raspberrypi,docker,vscode,github&theme=dark" />
-</p>
+![Home Assistant](https://img.shields.io/badge/Home_Assistant-41BDF5?logo=home-assistant&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
 </div>
 
----
+# 👋 Bienvenue
 
-### 🎨 Dashboard & UI Showcase
-> Mon objectif : Créer des interfaces domotiques fluides avec un effet **Glassmorphism**.
+Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Assistant**, en français. Beaucoup sont pensés pour les tablettes murales.
 
-* 🖼️ **Custom Cards :** Design de cartes personnalisées via `button-card` et `layout-card`.
-* 🎭 **CSS Injection :** Utilisation de `card-mod` pour des effets de flou et de transparence.
-* 📊 **Data Viz :** Graphiques en temps réel avec `apexcharts-card`.
+> 💬 **Une question, une idée, un bug ?** Rejoignez le Discord Nexus : **https://discord.gg/KV7V337FuM**
 
-### ⚙️ Automation Logic (The Brain)
-- 🧠 **JavaScript Engine :** Développement de fonctions avancées sous **Node-RED**.
-- 📡 **Sensors :** Gestion optimisée des données Zigbee et MQTT.
-- ⚡ **Performance :** Scripts optimisés pour une latence zéro.
+## ⭐ À découvrir en premier
 
----
+| [Nexus Maison](https://github.com/xez7082/nexus-maison) | [Nexus Solaire](https://github.com/xez7082/nexus-solaire) |
+|:---:|:---:|
+| [<img src="img/nexus-maison.jpg" alt="Accueil de Nexus Maison, avec les pièces rangées par étage" width="400" />](https://github.com/xez7082/nexus-maison) | [<img src="img/nexus-solaire.jpg" alt="Tableau de bord Nexus Solaire avec panneaux et batteries" width="400" />](https://github.com/xez7082/nexus-solaire) |
+| Vos pages construites étage par étage, sans YAML | Trois écrans solaires pour tablette murale |
+| **[Nettoyeur de configuration](https://github.com/xez7082/ha-unused-scan)** | **[Water Tank Card](https://github.com/xez7082/water-tank-card)** |
+| [<img src="img/nettoyeur.jpg" alt="Nettoyeur de configuration, liste des automatisations à examiner" width="400" />](https://github.com/xez7082/ha-unused-scan) | [<img src="img/water-tank-card.jpg" alt="Cuve d'eau remplie à 68 pour cent" width="400" />](https://github.com/xez7082/water-tank-card) |
+| Repère ce qui ne sert plus et l'archive | Le niveau de votre cuve en direct |
 
-### 📈 Activity & Insights
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xez7082&bg_color=00000000&color=3388ff&line=3388ff&point=ffffff&area=true&hide_border=true" width="100%" />
+*Captures réalisées avec des données de démonstration.*
 
-  <br>
+## 🧩 Toutes mes applications
 
-  <img src="https://github-readme-stats.vercel.app/api?username=xez7082&show_icons=true&theme=transparent&bg_color=00000000&title_color=3388ff&text_color=ffffff&icon_color=3388ff&border_color=ffffff33" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xez7082&layout=compact&theme=transparent&bg_color=00000000&title_color=3388ff&text_color=ffffff&border_color=ffffff33" width="48%" />
-</div>
+### ⚡ Énergie
 
----
+| Application | À quoi ça sert |
+|---|---|
+| [**Nexus Solaire**](https://github.com/xez7082/nexus-solaire) | Trois tableaux de bord solaires en plein écran |
+| [**Solar Master Card**](https://github.com/xez7082/solar-master-card) | Production solaire, batteries, météo et économies |
+| [**Energie Card Ultimate**](https://github.com/xez7082/energie-card) | Solaire, StorCube et Marstek Venus sur une seule carte |
+| [**Solaire Card**](https://github.com/xez7082/solaire) | Vos mesures placées sur votre propre image |
+| [**Batteries**](https://github.com/xez7082/batteries) | Marstek Venus E et StorCube (projet en cours) |
 
-<p align="right">
-  <i>Dernière mise à jour le 19 février 2026 ❄️</i>
-</p>
+### 🏠 Maison
 
----
+| Application | À quoi ça sert |
+|---|---|
+| [**Nexus Maison**](https://github.com/xez7082/nexus-maison) | Tableau de bord complet, étage par étage |
+| [**Étage Card**](https://github.com/xez7082/etage) | Températures, fenêtres, prises et lumières de l’étage |
+| [**RDC Floor Card**](https://github.com/xez7082/rez-de-chauss-) | La même chose pour le rez-de-chaussée |
+| [**Ultra Appliance Card**](https://github.com/xez7082/-dist-appliance-card.js) | L’état animé de vos appareils électroménagers |
+| [**Gestion des Plantes**](https://github.com/xez7082/plantes-card) | Humidité, lumière et engrais de vos plantes |
+| [**Water Tank Card**](https://github.com/xez7082/water-tank-card) | Niveau et volume de votre cuve d’eau |
+| [**Spa Card**](https://github.com/xez7082/spa-card) | Commande et entretien d’un spa Lay-Z-Spa |
+
+### 🎨 Santé, météo et style
+
+| Application | À quoi ça sert |
+|---|---|
+| [**Health Dashboard Card**](https://github.com/xez7082/health-dashboard-card) | Forme, sommeil, nutrition et poids |
+| [**Météo HA**](https://github.com/xez7082/meteo) | Météo animée, pollens et vigilance |
+| [**Resident Evil Card**](https://github.com/xez7082/RE2) | Toute la maison dans l’ambiance de la série (création de fan) |
+| [**Glassmorphism Blue Neon**](https://github.com/xez7082/glass-theme) | Thème à effet de verre et néon cyan |
+
+### 🛠️ Outils
+
+| Application | À quoi ça sert |
+|---|---|
+| [**Correcteur en direct**](https://github.com/xez7082/ha-correcteur-direct) | Explique et corrige les erreurs du journal avec Mistral AI |
+| [**Nettoyeur de configuration**](https://github.com/xez7082/ha-unused-scan) | Repère les fichiers et automatisations qui ne servent plus |
 
 ## 💖 Soutenir mon travail
 
-Si tu trouves mes projets utiles, tu peux me donner un petit coup de pouce via PayPal. Chaque don, même minime, m'aide énormément à continuer !
+Tout est gratuit. Si mes projets vous sont utiles, vous pouvez me donner un petit coup de pouce :
 
-[![Faire un don avec PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/xez7082)
-
----
+[![Faire un don avec PayPal](https://img.shields.io/badge/Faire_un_don-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/xez7082)
