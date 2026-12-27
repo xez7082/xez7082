@@ -26,6 +26,10 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 
 *Captures réalisées avec des données de démonstration.*
 
+### 🚪 Mon portail complet
+
+[<img src="img/portail.jpg" alt="Nexus Portail, page de l'étage avec ses capteurs et ses commandes" width="100%" />](https://github.com/xez7082/portail)
+
 ## 🧩 Toutes mes applications
 
 ### ⚡ Énergie
@@ -42,6 +46,7 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 
 | Application | À quoi ça sert |
 |---|---|
+| [**Nexus Portail**](https://github.com/xez7082/portail) | Mon portail complet : une soixantaine de pages pour tablette murale |
 | [**Nexus Maison**](https://github.com/xez7082/nexus-maison) | Tableau de bord complet, étage par étage |
 | [**Étage Card**](https://github.com/xez7082/etage) | Températures, fenêtres, prises et lumières de l’étage |
 | [**RDC Floor Card**](https://github.com/xez7082/rez-de-chauss-) | La même chose pour le rez-de-chaussée |
