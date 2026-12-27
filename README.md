@@ -20,8 +20,8 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 |:---:|:---:|
 | [<img src="img/nexus-maison.jpg" alt="Accueil de Nexus Maison, avec les pièces rangées par étage" width="400" />](https://github.com/xez7082/nexus-maison) | [<img src="img/nexus-solaire.jpg" alt="Tableau de bord Nexus Solaire avec panneaux et batteries" width="400" />](https://github.com/xez7082/nexus-solaire) |
 | Vos pages construites étage par étage, sans YAML | Trois écrans solaires pour tablette murale |
-| **[Nettoyeur de configuration](https://github.com/xez7082/ha-unused-scan)** | **[Water Tank Card](https://github.com/xez7082/water-tank-card)** |
-| [<img src="img/nettoyeur.jpg" alt="Nettoyeur de configuration, liste des automatisations à examiner" width="400" />](https://github.com/xez7082/ha-unused-scan) | [<img src="img/water-tank-card.jpg" alt="Cuve d'eau remplie à 68 pour cent" width="400" />](https://github.com/xez7082/water-tank-card) |
+| **[Nexus Nettoyeur](https://github.com/xez7082/ha-unused-scan)** | **[Nexus Cuve](https://github.com/xez7082/water-tank-card)** |
+| [<img src="img/nettoyeur.jpg" alt="Nexus Nettoyeur, liste des automatisations à examiner" width="400" />](https://github.com/xez7082/ha-unused-scan) | [<img src="img/water-tank-card.jpg" alt="Cuve d'eau remplie à 68 pour cent" width="400" />](https://github.com/xez7082/water-tank-card) |
 | Repère ce qui ne sert plus et l'archive | Le niveau de votre cuve en direct |
 
 *Captures réalisées avec des données de démonstration.*
@@ -37,10 +37,10 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 | Application | À quoi ça sert |
 |---|---|
 | [**Nexus Solaire**](https://github.com/xez7082/nexus-solaire) | Trois tableaux de bord solaires en plein écran |
-| [**Solar Master Card**](https://github.com/xez7082/solar-master-card) | Production solaire, batteries, météo et économies |
-| [**Energie Card Ultimate**](https://github.com/xez7082/energie-card) | Solaire, StorCube et Marstek Venus sur une seule carte |
-| [**Solaire Card**](https://github.com/xez7082/solaire) | Vos mesures placées sur votre propre image |
-| [**Batteries**](https://github.com/xez7082/batteries) | Marstek Venus E et StorCube (projet en cours) |
+| [**Nexus Solar Master**](https://github.com/xez7082/solar-master-card) | Production solaire, batteries, météo et économies |
+| [**Nexus Énergie**](https://github.com/xez7082/energie-card) | Solaire, StorCube et Marstek Venus sur une seule carte |
+| [**Nexus Solaire Image**](https://github.com/xez7082/solaire) | Vos mesures placées sur votre propre image |
+| [**Nexus Batteries**](https://github.com/xez7082/batteries) | Marstek Venus E et StorCube (projet en cours) |
 
 ### 🏠 Maison
 
@@ -48,28 +48,28 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 |---|---|
 | [**Nexus Portail**](https://github.com/xez7082/portail) | Mon portail complet : une soixantaine de pages pour tablette murale |
 | [**Nexus Maison**](https://github.com/xez7082/nexus-maison) | Tableau de bord complet, étage par étage |
-| [**Étage Card**](https://github.com/xez7082/etage) | Températures, fenêtres, prises et lumières de l’étage |
-| [**RDC Floor Card**](https://github.com/xez7082/rez-de-chauss-) | La même chose pour le rez-de-chaussée |
-| [**Ultra Appliance Card**](https://github.com/xez7082/-dist-appliance-card.js) | L’état animé de vos appareils électroménagers |
-| [**Gestion des Plantes**](https://github.com/xez7082/plantes-card) | Humidité, lumière et engrais de vos plantes |
-| [**Water Tank Card**](https://github.com/xez7082/water-tank-card) | Niveau et volume de votre cuve d’eau |
-| [**Spa Card**](https://github.com/xez7082/spa-card) | Commande et entretien d’un spa Lay-Z-Spa |
+| [**Nexus Étage**](https://github.com/xez7082/etage) | Températures, fenêtres, prises et lumières de l’étage |
+| [**Nexus Rez-de-chaussée**](https://github.com/xez7082/rez-de-chauss-) | La même chose pour le rez-de-chaussée |
+| [**Nexus Électroménager**](https://github.com/xez7082/-dist-appliance-card.js) | L’état animé de vos appareils électroménagers |
+| [**Nexus Plantes**](https://github.com/xez7082/plantes-card) | Humidité, lumière et engrais de vos plantes |
+| [**Nexus Cuve**](https://github.com/xez7082/water-tank-card) | Niveau et volume de votre cuve d’eau |
+| [**Nexus Spa**](https://github.com/xez7082/spa-card) | Commande et entretien d’un spa Lay-Z-Spa |
 
 ### 🎨 Santé, météo et style
 
 | Application | À quoi ça sert |
 |---|---|
-| [**Health Dashboard Card**](https://github.com/xez7082/health-dashboard-card) | Forme, sommeil, nutrition et poids |
-| [**Météo HA**](https://github.com/xez7082/meteo) | Météo animée, pollens et vigilance |
-| [**Resident Evil Card**](https://github.com/xez7082/RE2) | Toute la maison dans l’ambiance de la série (création de fan) |
-| [**Glassmorphism Blue Neon**](https://github.com/xez7082/glass-theme) | Thème à effet de verre et néon cyan |
+| [**Nexus Santé**](https://github.com/xez7082/health-dashboard-card) | Forme, sommeil, nutrition et poids |
+| [**Nexus Météo**](https://github.com/xez7082/meteo) | Météo animée, pollens et vigilance |
+| [**Nexus RE2**](https://github.com/xez7082/RE2) | Toute la maison dans l’ambiance de la série (création de fan) |
+| [**Nexus Glass**](https://github.com/xez7082/glass-theme) | Thème à effet de verre et néon cyan |
 
 ### 🛠️ Outils
 
 | Application | À quoi ça sert |
 |---|---|
-| [**Correcteur en direct**](https://github.com/xez7082/ha-correcteur-direct) | Explique et corrige les erreurs du journal avec Mistral AI |
-| [**Nettoyeur de configuration**](https://github.com/xez7082/ha-unused-scan) | Repère les fichiers et automatisations qui ne servent plus |
+| [**Nexus Correcteur**](https://github.com/xez7082/ha-correcteur-direct) | Explique et corrige les erreurs du journal avec Mistral AI |
+| [**Nexus Nettoyeur**](https://github.com/xez7082/ha-unused-scan) | Repère les fichiers et automatisations qui ne servent plus |
 
 ## 💖 Soutenir mon travail
 
