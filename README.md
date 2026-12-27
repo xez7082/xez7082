@@ -2,7 +2,7 @@
 
 <img src="img/banniere.png" alt="Nexus : tableaux de bord et outils gratuits pour Home Assistant, en français" width="100%" />
 
-[![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
+[![Rejoindre le Discord Nexus](https://img.shields.io/badge/Discord-Rejoindre-5865F2?logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
 ![Home Assistant](https://img.shields.io/badge/Home_Assistant-41BDF5?logo=home-assistant&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
