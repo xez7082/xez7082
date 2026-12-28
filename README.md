@@ -68,6 +68,7 @@ Je crée des **tableaux de bord, des cartes et des outils gratuits pour Home Ass
 
 | Application | À quoi ça sert |
 |---|---|
+| [**Nexus Kiosk**](https://github.com/xez7082/nexus-kiosk) | Navigateur plein écran Android pour tablette murale, piloté par Home Assistant (nouveau) |
 | [**Nexus Correcteur**](https://github.com/xez7082/ha-correcteur-direct) | Explique et corrige les erreurs du journal avec Mistral AI |
 | [**Nexus Nettoyeur**](https://github.com/xez7082/ha-unused-scan) | Repère les fichiers et automatisations qui ne servent plus |
 
